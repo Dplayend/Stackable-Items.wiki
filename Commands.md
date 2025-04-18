@@ -10,7 +10,7 @@ Result: This will add a item to the config list, now the item stack max size of 
 
 ![2025-04-18_03 04 48](https://github.com/user-attachments/assets/bdb0924b-0ea9-4c3f-aef8-bd7a9daab820)
 
-## Edit Command - list
+## Edit Command - List
 Command: `/stackable edit list <Item> <Count>`
 
 Example: `/stackable edit list minecraft:apple 24`
