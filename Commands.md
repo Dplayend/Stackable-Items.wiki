@@ -49,7 +49,7 @@ Result: This will change the format of how the number of stacks is displayed if 
 ![2025-05-18_02 46 25](https://github.com/user-attachments/assets/5e17fad1-39cd-4b8e-af80-dcc25b23ab6b)
 ![2025-05-18_02 46 58](https://github.com/user-attachments/assets/9253e3ef-6333-48c1-bee3-22481030b768)
 
-## Client Command - CountType
+## Client Command - ShowHeldItem
 Command: `/stackable client showHeldItem <Boolean>`
 
 Example: `/stackable client showHeldItem true`
