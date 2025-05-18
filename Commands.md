@@ -33,7 +33,7 @@ Command: `/stackable edit maxDefault <Count>`
 
 Example: `/stackable edit maxDefault 1000000000`
 
-Result: This will allow you to change the default maximum stack of items, the maximum that can be placed is 1 billion.
+Result: This will allow you to change the default maximum stack of items, the maximum that can be placed is 1 billion. Note: this will only affect the items with 64 of stack size, also this will not affect the items changed by groups and the config list
 
 ![2025-05-18_02 39 09](https://github.com/user-attachments/assets/a52c2dca-5744-442b-80a3-611397d5cc82)
 
