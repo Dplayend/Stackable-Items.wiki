@@ -46,11 +46,11 @@ Bed Group:
 
 Banner Group:
 
-![image](https://github.com/user-attachments/assets/16c52df5-748e-4722-979b-719bd16dc992)
+![image](https://github.com/user-attachments/assets/3bb2ee29-98a1-4ca7-b938-854f4f790446)
 
 Banner Pattern Group:
 
-![image](https://github.com/user-attachments/assets/ef0c1744-7427-4d64-9a8e-f5827fd6b75b)
+![image](https://github.com/user-attachments/assets/1c785537-5b71-4c28-8ab6-c33cefb2c04d)
 
 Bucket Group:
 
