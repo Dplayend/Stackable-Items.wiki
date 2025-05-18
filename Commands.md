@@ -24,7 +24,9 @@ Command: `/stackable edit group <Type> <Count>`
 
 Example: `/stackable edit group banner 24`
 
-Result: This edits the maximum stack size of the group, there is 9 types of groups, `banner`, `bannerPattern`, `boat`, `bucket`, `horseArmor`, `minecart`, `musicDisc`, `potion`, `sign`. If you add any item included in a group this will work and you can change the item each one by one, for example you want the red bed item max stack size change it to 4, the other beds will set it to 64.
+Group Values: `banner` `bannerPattern` `bed` `boat` `bucket` `horseArmor` `minecart` `musicDisc` `potion` `shulkerBox` `sign`
+
+Result: This edits the maximum stack size of the group, If you add any item included in a group this will work and you can change the item each one by one, for example you want the red bed item max stack size change it to 4, the other beds will set it to 64.
 
 ![2025-04-18_03 21 31](https://github.com/user-attachments/assets/ebe4e146-6b4a-48e6-93f1-19158fc14772)
 
