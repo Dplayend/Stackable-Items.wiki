@@ -44,7 +44,7 @@ Command: `/stackable client countType <Type>`
 
 Example: `/stackable client countType name`
 
-Values: `tooltip` `name` `none`
+Type Values: `tooltip` `name` `none`
 
 Result: This will change the format of how the number of stacks is displayed if the item has more than a thousand in quantity. By default the config value is `tooltip` like the second image.
 
